@@ -91,3 +91,7 @@ namespace perro
 }
 Conclusión
 se puede concluir que se cumplieron con los objetvos propuestos para esta practica asi como crear la clase mascota y las propiedades que se les dio a algunas variables como publicas o protejidas que se utilizaron para la herencia
+Bibliografía
+CEBALLOS SIERRA, Francisco Javier. Microsoft C#. Curso de programación. México, Alfaomega, 2007
+DEITEL, Harvey y Deitel, PAUL. C# Cómo programar. España, Pearson, 2007
+LÓPEZ ROMÁN, Leobardo. Metodología de la programación orientada a objetos. México, Alfaomega, 2007
