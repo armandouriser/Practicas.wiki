@@ -1,4 +1,4 @@
-Encapsulamiento y herencia
+
 Objetivos de aprendizaje
 I. Objetivo general: Entender la reutilización de código a partir de una clase
 base, obviando la implementación de los métodos y propiedades, y ocultando al usuario la estructura interna de programación.
