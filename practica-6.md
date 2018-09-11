@@ -1,3 +1,4 @@
+Universidad Nacional Autónoma de México Facultad de Ingeniería Técnicas de Programación - Ingeniería Mecatrónica Arreglos unidimensionales No de práctica: 6
 Objetivos de aprendizaje
 I. Objetivos generales: Entender el uso, creación y manejo de los datos conocidos
 como arreglos unidimensionales.
@@ -16,3 +17,25 @@ forma consecutiva, el índice representa la posición relativa de los datos en l
 memoria. La primer posición del arreglo puede corresponder al índice 0 o 1
 (dependiendo del lenguaje de programación) y la última posición correspondería,
 respectivamente, al índice N-1 o N.
+Actividad 1
+
+Implementación de un arreglo
+
+El alumno utilizará una estructura de datos del tipo arreglo para generar un
+registro de datos de algún tipo de objeto utilizando al menos 3 operaciones
+fundamentales para el manejo de arreglos, incluyendo el manejo de al menos 2
+excepciones.
+
+II. Actividad 2
+
+Operaciones con los datos de arreglos
+
+El alumno realizará operaciones con los valores almacenados en al menos dos
+arreglos, utilizando para ello las estructuras de control más adecuadas.
+Bibliografía
+ CEBALLOS SIERRA, Francisco Javier. Microsoft C#. Curso de
+programación. México, Alfaomega, 2007
+ DEITEL, Harvey y Deitel, PAUL. C# Cómo programar. España, Pearson,
+2007
+ LÓPEZ ROMÁN, Leobardo. Metodología de la programación orientada a
+objetos. México, Alfaomega, 2007
